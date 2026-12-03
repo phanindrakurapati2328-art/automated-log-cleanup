@@ -31,12 +31,24 @@ The application server's log directory can accumulate old rotated logs over time
 automated-log-cleanup/
 ├── README.md
 ├── cleanup.sh
-└── cron-job.txt
+├── cron-job.txt
+├── architecture/
+│   └── workflow.md
+└── docs/
+    └── testing.md
 ```
 
 - `cleanup.sh`: Bash script that removes matching old log files and prints a timestamped status line.
 - `cron-job.txt`: Cron schedule and output-redirection configuration.
 - `README.md`: Project explanation, setup, and validation steps.
+
+## Project Documentation
+
+Use these supporting documents to explore the implementation:
+
+- [Workflow architecture](./architecture/workflow.md): visual flow of the Cron-triggered cleanup process.
+- [Testing and validation](./docs/testing.md): test cases, commands, observed results, and the remaining scheduled-run verification.
+
 
 On the Linux machine, the script is installed at `/root/bin/cleanup.sh`. In this repository, it is stored at the project root for version control.
 
